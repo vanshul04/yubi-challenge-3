@@ -2,7 +2,7 @@
 
 - **Candidate:** Vanshul Lalwani  
 - **Institution:** VIT BHOPAL UNIVERSITY
-- **Repository:** [[GitHub R](https://github.com/vanshul04/yubi-challenge-3)
+- **Repository:** [Github Link](https://github.com/vanshul04/yubi-challenge-3)
 - **Commit Hash:** 
 
 ---
