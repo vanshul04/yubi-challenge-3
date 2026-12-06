@@ -1,9 +1,9 @@
 # Submission — Problem 3: Adversarial Market-Making Agent
 
-- **Candidate:** [Candidate Full Name]
-- **Institution:** [College Name | Roll Number]
-- **Repository:** [GitHub Repository Link]
-- **Commit Hash:** [Target Commit Hash]
+- **Candidate:** Vanshul Lalwani  
+- **Institution:** VIT BHOPAL UNIVERSITY
+- **Repository:** [[GitHub R](https://github.com/vanshul04/yubi-challenge-3)
+- **Commit Hash:** 
 
 ---
 
